@@ -1,0 +1,449 @@
+id,keyword
+1,crispr cell
+2,RNAi cell
+3,shRNA cell
+4,siRNA cell
+5,Metabolism
+6,Ferroptosis
+7,Cuproptosis
+8,breast cancer
+9,liver cancer
+10,Hepatocellular carcinoma
+11,Intrahepatic cholangiocarcinoma
+12,Combined hepatocellular cholangiocarcinoma
+13,Hepatitis B virus
+14,Hepatitis C virus
+15,Non-alcoholic fatty liver disease
+16,Alcohol-related liver diseases
+17,Drug Induced Liver Injury
+18,Lung cancer
+19,Non-small cell lung cancer
+20,Small cell lung cancer
+21,Lung adenocarcinoma
+22,Lung squamous cell carcinoma
+23,Gefitinib
+24,Colorectal cancer
+25,Early colorectal cancer
+26,Advanced colorectal cancer
+27,Metastatic colorectal cancer
+28,Microsatellite instability-high colorectal cancer
+29,Lynch syndrome-associated colorectal cancer
+30,Cervical cancer
+31,Human papillomavirus type 16
+32,Human papillomavirus type 18
+33,Cervical squamous cell carcinoma
+34,Cervical adenocarcinoma
+35,p16 protein
+36,Ki-67 antigen
+37,HPV E6 gene
+38,HPV E7 gene
+39,immunity
+40,Helper T cells
+41,Cytotoxic T cells
+42,Regulatory T cells
+43,B lymphocytes
+44,Natural killer cells
+45,Interleukin-2
+46,Tumor necrosis factor-¦Á
+47,Immunoglobulin
+48,Major histocompatibility complex
+49,Programmed cell death protein 1
+50,Cytotoxic T-lymphocyte-associated protein 4
+51,Cytokine signaling pathway
+52,Immune synapse
+54,Diabetes mellitus
+55,Obesity
+56,Hyperlipidemia
+57,Mitochondrial dysfunction
+58,Gut microbiota metabolism
+59,Tumor metabolic reprogramming
+60,Warburg effect
+61,Metabolism mechanism
+62,Autophagy/ubiquitination
+63,Macroautophagy
+64,Autophagy
+65,ubiquitination
+66,Microautophagy
+67,Chaperone-mediated autophagy
+68,Autophagosome formation
+69,Autophagolysosome fusion
+70,Autophagy-related genes
+71,Monoubiquitination
+72,Polyubiquitination
+73,Ubiquitin-activating enzyme
+74,Ubiquitin-conjugating enzyme
+75,Ubiquitin ligase
+76,Deubiquitinating enzymes
+77,Linear ubiquitination
+78,Lysosomal
+79,Lysosomal storage disorders
+80,Neurodegenerative diseases
+81,Lysosomal protein sorting
+82,Transport vesicles
+83,Proton pump
+84,Intracellular digestion
+85,Substance degradation
+86,Autophagosome fusion
+87,epigenetic
+88,DNA methylation
+89,Histone modification
+90,Chromatin remodeling
+91,Non-coding RNA
+92,Methyltransferase
+93,Demethylase
+94,Histone acetylation
+95,Histone methylation
+96,Histone phosphorylation
+97,Genomic imprinting
+98,X chromosome inactivation
+99,Epigenetic memory
+100,Epigenetic regulatory network
+101,MicroRNA
+102,Long non-coding RNA
+103,Vaccine
+107,Immunization
+108,Adjuvant
+109,Immune response
+110,Viral vector vaccine
+111,RNA vaccine
+112,Protein-based vaccine
+113,Vaccine development
+114,Immune evasion
+115,Antibody
+116,Monoclonal antibody
+117,Polyclonal antibody
+118,Neutralizing antibody
+119,Antigen
+120,Antibody engineering
+121,Antibody binding site
+122,Antibody targeting
+123,Humanized antibody
+124,Membrane protein
+125,Transport protein
+126,Ion channel
+127,Receptor protein
+128,Extracellular domain
+129,Transmembrane domain
+130,Membrane-bound protein
+131,Intracellular signaling
+132,Receptor activation
+133,Membrane protein complex
+134,Kinase
+135,Protein kinase
+136,Receptor tyrosine kinase (RTK)
+137,Serine/threonine kinase
+138,Phosphorylation
+139,ATP-binding site
+140,Signal transduction
+141,MAP kinase (Mitogen-Activated Protein kinase)
+142,Kinase inhibitor
+143,Autophosphorylation
+144,"Tumor Microenvironment, TME"
+145,Tumor Immune Evasion
+146,"Tumor-Associated Macrophages, TAMs"
+147,Immunosuppression
+148,Tumor Angiogenesis
+149,"Extracellular Matrix, ECM"
+150,Immune Checkpoints
+151,Tumor Stroma
+152,Transcription Factors
+153,Transcription Activation
+154,Transcription Repression
+155,Epigenetic Regulation
+156,Promoter
+157,Enhancer
+158,Coactivators
+159,RNA Polymerase II
+160,Mitochondrial Function
+161,Mitochondrial Dynamics
+162,Mitochondrial Biogenesis
+163,Mitophagy
+164,Mitochondrial Membrane Potential
+165,"Mitochondrial DNA, mtDNA"
+166,Oxidative Phosphorylation
+167,Mitochondria and Cancer
+168,RNA Methylation
+169,"N6-Methyladenosine, m6A"
+170,RNA Editing
+171,RNA Pseudouridination
+172,RNA Modifications and Post-transcriptional Regulation
+173,RNA Demethylation
+174,RNA Modifications and Disease
+175,RNA Modifying Enzymes
+176,Metabolic Reprogramming
+177,Cancer Cell Metabolism
+178,Energy Metabolism
+179,Metabolic Adaptation
+180,Metabolism and Tumor Microenvironment
+182,Pyroptosis
+183,Inflammasome
+184,Gasdermin Proteins
+185,NLRP3 Inflammasome
+186,IL-1¦Â Release
+188,Inflammation Activation
+189,Cell Death
+190,Lactylation
+191,Protein Lactylation
+192,Histone Lactylation
+193,Lactic Acid Metabolism
+194,Lactate Accumulation
+195,Oxidative Stress
+196,Lactate Receptors
+197,Cellular Senescence
+198,Senescence-Associated Secretory Phenotype
+199,Telomere Shortening
+200,Senescence-Associated Genes
+201,Senescent Cells
+202,Senescence Regulation
+203,Cell Cycle Arrest
+204,Genomics
+205,Proteomics
+206,Metabolomics
+207,Bioinformatics
+208,Molecular Biology
+209,Cell Biology
+210,Immunology
+211,Pharmacology
+212,Toxicology
+213,Drug Discovery
+214,Drug Design
+215,Drug Screening
+216,Clinical Trials
+217,Drug Metabolism
+218,Pharmacokinetics
+219,Drug Toxicology
+220,Pharmaceutical Formulation
+221,Drug Delivery Systems
+222,Genetic Engineering
+223,Gene Editing
+224,Gene Therapy
+225,Cell Therapy
+226,Tissue Engineering
+227,Monoclonal Antibodies
+228,Biosensors
+229,Cancer
+230,Cardiovascular Diseases
+231,Infectious Diseases
+232,Autoimmune Diseases
+233,Metabolic Diseases
+234,Rare Diseases
+235,Respiratory Diseases
+236,Digestive Diseases
+237,Bacteriology
+238,Virology
+239,Mycology
+240,Synthetic Biology
+241,Immunotherapy
+242,Neuroscience
+243,Cell Signaling
+244,Mitochondria
+245,Apoptosis
+246,Cell Cycle
+247,Epigenetics
+248,Genome
+249,Protein
+250,Metabolome
+251,Sequence Analysis
+252,DNA
+253,Cell
+254,Immune System
+255,Drug
+256,Biotransformation
+257,Cloning
+258,Drug Target
+259,Prostate Cancer
+260,Gastric Cancer
+261,Pancreatic Cancer
+262,Renal Cell Carcinoma
+263,Leukemia
+264,Lymphoma
+265,Oncogene
+266,Tumor Suppressor Gene
+267,Cancer Stem Cells
+268,Tumor Microenvironment
+269,Tumor Markers
+270,Pathogen
+271,Microorganism
+272,DNA Synthesis
+273,Stem Cell
+274,cAMP Signaling Pathway
+275,"Programmed Cell Death, PCD"
+276,Cell Cycle Checkpoints
+277,Gene
+278,Amino Acid
+279,Primary Metabolite
+280,Biological Databases
+281,RNA
+282,Prokaryotic Cell
+283,Innate Immunity
+284,Pharmacodynamics
+285,Reactive Metabolite
+286,Nucleotide
+287,Vector
+288,Lead Compound
+289,Recombinant DNA Technology
+290,Infection
+291,Bacteria
+292,Metabolic Engineering
+293,"Embryonic Stem Cell, ESC"
+294,PI3K/AKT Signaling Pathway
+295,Apoptotic Body
+296,Cyclins
+297,Histone Modifications
+298,Polypeptide
+299,Secondary Metabolite
+300,Eukaryotic Cell
+301,Adaptive Immunity
+302,Plasmid
+303,Drug Candidate
+304,Inflammation
+305,Virus
+306,Protein Engineering
+307,Adult Stem Cell
+308,MAPK Signaling Pathway
+309,"Chaperone-Mediated Autophagy, CMA"
+310,Apoptotic Signal
+311,CDKs
+312,Epigenetic Reprogramming
+313,Proteome
+314,Cell Membrane
+315,Receptor
+316,DNA Damage
+317,Sequencing
+318,Host Cell
+319,Microbial Diversity
+320,"Induced Pluripotent Stem Cell, iPSC"
+321,JAK/STAT Signaling Pathway
+322,Autophagosome
+323,Apoptotic Pathway
+324,Cell Cycle Regulation
+325,Chromosome
+326,"Post-Translational Modification, PTM"
+327,Nucleus
+328,Agonist
+329,Read Length
+330,Recombinant DNA
+331,Biomanufacturing
+332,T Cell
+333,Differentiation
+334,Wnt Signaling Pathway
+335,Autolysosome
+336,Apoptotic Index
+337,Genome Sequencing
+338,Protein Folding
+339,Cytoplasm
+340,Antagonist
+341,Coverage
+342,Transformation
+343,Drug Optimization
+344,B Cell
+345,Hedgehog Signaling Pathway
+346,Autophagic Flux
+347,Genome Annotation
+348,Protein Function
+349,Transcription
+350,Organelle
+351,Immunological Memory
+352,Therapeutic Index
+353,Reference Genome
+354,DNA Extraction
+355,Target Identification
+356,Inflammatory Response
+357,NF-¦ÊB Signaling Pathway
+358,Whole-Genome Methylation Analysis
+359,Polymerase Chain Reaction
+360,Target Validation
+361,Epigenetic Variation
+362,Cancer Immunology
+363,Drug-Metabolizing Enzyme
+364,Gel Electrophoresis
+365,"High-Throughput Screening, HTS"
+366,Transposon
+367,Transplantation Immunology
+368,DNA Sequencing
+369,Lead Optimization
+370,Infection Immunology
+371,Site-Directed Mutagenesis
+372,Gene Knockout
+373,Gene Knockin
+374,CRISPR-Cas9
+375,Pharmacogenomics
+376,Biomarker Discovery
+377,Cancer Biology
+378,Leukocyte
+379,Enzyme Inhibitor
+380,Sanger Sequencing
+381,Gene Function Study
+382,Anticancer Drug Discovery
+383,Cancer Genomics
+384,Evolutionary Genomics
+385,Drug Target Identification
+386,Cancer Proteomics
+387,Clinical Proteomics
+388,Southern Blot
+389,Northern Blot
+390,"RNA Interference, RNAi"
+391,Stem Cell Biology
+392,Developmental Biology
+393,Immunology Cell Biology
+394,Neurobiology
+395,Cell Junction
+396,Cell Polarity£º
+397,Cell Migration
+398,Cell Metabolism
+399,"Natural Killer Cell, NK Cell"
+400,Macrophage
+401,Dendritic Cell
+402,Neutrophil
+403,Immunoregulation
+404,Immunosenescence
+405,Immunometabolism
+406,Ion Channel Modulator
+407,Gene Expression Modulator
+408,Cell Cycle Inhibitor
+409,Immunomodulator
+410,Antibiotic
+411,"Next-Generation Sequencing, NGS"
+412,Illumina Sequencing
+413,PacBio Sequencing
+414,Oxford Nanopore Sequencing
+415,"Whole Genome Sequencing, WGS"
+416,"Whole Exome Sequencing, WES"
+417,Sequencing Library
+418,Sequencing Platform
+419,Sequencing Depth
+420,Single-Cell Sequencing
+421,Metagenomic Sequencing
+422,Protein Production
+423,Anti-Infective Drug Discovery
+424,Checkpoint Inhibitors
+425,iPSC Reprogramming
+426,Microtubule-Associated Protein 1 Light Chain 3
+427,Intrinsic Pathway
+428,CNS Drug Discovery
+429,CAR-T Cell Therapy
+430,Stem Cell Differentiation Medium
+431,Ligand
+432,Sequestosome 1
+433,Death Receptor
+434,"Genetically Modified Organism, GMO"
+435,Cardiovascular Drug Discovery
+436,Flow Cytometry
+437,Stem Cell Transplantation
+439,Beclin-1
+440,Mitochondrial Pathway
+441,Drug Development
+442,Immunomodulatory Drug Discovery
+443,Immunofluorescence
+444,Stem Cell Gene Editing
+445,Second Messenger
+446,Unc-51 Like Autophagy Activating Kinase 1 Complex
+447,"Apoptosis-Inducing Factor, AIF"
+448,Western Blot
+449,Signaling Pathway
+450,Phosphatidylinositol 3-Kinase Complex
+451,Apoptosis Inhibition
+452,Enzyme-Linked Immunosorbent Assay
+453,Feedback Regulation
+454,Mechanistic Target of Rapamycin
+455,Apoptosis Induction
